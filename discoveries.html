@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discoveries | Newton's World</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="orb"></div>
+        <div class="apple">
+            <i class="fas fa-apple-alt"></i>
+        </div>
+        <p>Loading Newton's World...</p>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-atom"></i>
+                <span>Newton's World</span>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Newton</a></li>
+                    <li><a href="discoveries.html" class="active">Discoveries</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Discoveries Hero -->
+    <section class="discoveries-hero">
+        <div class="container">
+            <h1 class="page-title animate-fade-in">Newton's Discoveries</h1>
+            <p class="page-subtitle animate-slide-up">Exploring the groundbreaking scientific contributions</p>
+        </div>
+        <div class="parallax-bg"></div>
+    </section>
+
+    <!-- Discoveries Section -->
+    <section class="discoveries-section">
+        <div class="container">
+            <div class="discovery-tabs">
+                <button class="tab-btn active" data-tab="gravity">Gravity</button>
+                <button class="tab-btn" data-tab="calculus">Calculus</button>
+                <button class="tab-btn" data-tab="motion">Laws of Motion</button>
+                <button class="tab-btn" data-tab="optics">Optics</button>
+            </div>
+
+            <div class="tab-content">
+                <div class="tab-pane active" id="gravity">
+                    <div class="discovery-content">
+                        <div class="discovery-image reveal">
+                            <img src="https://picsum.photos/seed/gravity/500/400.jpg" alt="Gravity">
+                        </div>
+                        <div class="discovery-text reveal">
+                            <h2>Universal Law of Gravitation</h2>
+                            <p>Newton's law of universal gravitation states that every particle attracts every other particle in the universe with a force that is directly proportional to the product of their masses and inversely proportional to the square of the distance between their centers.</p>
+                            <p>The famous story of Newton observing an apple fall from a tree inspired his thinking about gravity. He realized that the same force that caused the apple to fall also kept the Moon in orbit around the Earth.</p>
+                            <div class="formula">
+                                <p>F = G × (m₁ × m₂) / r²</p>
+                                <p>Where F is the gravitational force, G is the gravitational constant, m₁ and m₂ are the masses, and r is the distance between the centers of the masses.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-pane" id="calculus">
+                    <div class="discovery-content">
+                        <div class="discovery-image reveal">
+                            <img src="https://picsum.photos/seed/calculus/500/400.jpg" alt="Calculus">
+                        </div>
+                        <div class="discovery-text reveal">
+                            <h2>Calculus</h2>
+                            <p>Newton developed calculus, a branch of mathematics focused on limits, functions, derivatives, integrals, and infinite series. He called his method "the science of fluxions."</p>
+                            <p>Calculus provided a new and powerful mathematical tool for describing change and motion. It allowed scientists to calculate rates of change and areas under curves, which was essential for the development of physics and engineering.</p>
+                            <p>Although Newton developed calculus independently around 1666, he did not publish his work until later. This led to a priority dispute with German mathematician Gottfried Wilhelm Leibniz, who developed similar ideas around the same time.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-pane" id="motion">
+                    <div class="discovery-content">
+                        <div class="discovery-image reveal">
+                            <img src="https://picsum.photos/seed/motion/500/400.jpg" alt="Laws of Motion">
+                        </div>
+                        <div class="discovery-text reveal">
+                            <h2>Laws of Motion</h2>
+                            <p>Newton's three laws of motion form the foundation of classical mechanics:</p>
+                            <div class="laws-list">
+                                <div class="law-item">
+                                    <h3>First Law (Law of Inertia)</h3>
+                                    <p>An object at rest stays at rest, and an object in motion stays in motion at constant velocity, unless acted upon by an external force.</p>
+                                </div>
+                                <div class="law-item">
+                                    <h3>Second Law (F = ma)</h3>
+                                    <p>The acceleration of an object is directly proportional to the net force acting on it and inversely proportional to its mass.</p>
+                                </div>
+                                <div class="law-item">
+                                    <h3>Third Law (Action-Reaction)</h3>
+                                    <p>For every action, there is an equal and opposite reaction.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-pane" id="optics">
+                    <div class="discovery-content">
+                        <div class="discovery-image reveal">
+                            <img src="https://picsum.photos/seed/optics/500/400.jpg" alt="Optics">
+                        </div>
+                        <div class="discovery-text reveal">
+                            <h2>Optics</h2>
+                            <p>Newton made significant contributions to the field of optics. He demonstrated that white light is composed of all colors of the spectrum using a prism.</p>
+                            <p>His experiments with prisms showed that white light could be separated into a spectrum of colors, and that these colors could be recombined to form white light again. This challenged the prevailing belief that color was a modification of white light.</p>
+                            <p>Newton also developed the reflecting telescope, now known as the Newtonian telescope, which used mirrors instead of lenses to avoid chromatic aberration. This design is still widely used today in amateur astronomy.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-atom"></i>
+                    <span>Newton's World</span>
+                </div>
+                <div class="footer-links">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Newton</a></li>
+                        <li><a href="discoveries.html">Discoveries</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Newton's World. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
